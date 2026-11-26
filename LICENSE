@@ -1,0 +1,28 @@
+Copyright (c) 2026 Stephane Ngugi. All rights reserved.
+
+SOURCE CODE
+The source code in this repository (the build scripts, page templates and website code) is
+proprietary. No permission is granted to copy, modify, publish, distribute, sublicense or sell it,
+in whole or in part, without prior written permission from Stephane Ngugi. To ask for permission,
+contact her on LinkedIn: https://www.linkedin.com/in/stephane-njoki/
+
+Versions of this repository published before 26 November 2026 had no licence file, so no open
+licence was granted for their code. The article in those versions was offered under Creative
+Commons Attribution 4.0 (CC BY 4.0), and copies of those versions of the article keep that licence.
+
+Third-party code and fonts bundled with or loaded by the site (three.js, d3, KaTeX, flag-icons,
+Fira Sans, Source Sans 3 and Source Serif 4) keep their own licences, listed in data/SOURCES.md.
+
+CONTENT
+The text, maps, charts, figures and design of "Ebola in Africa: 2014 to 2026" (the storyboard,
+dashboard, film and article) are licensed under Creative Commons Attribution-NonCommercial 4.0
+(CC BY-NC 4.0); see LICENSE-CONTENT.md.
+
+DATA
+Data taken or derived from third-party sources keeps the licence of its source, as listed in
+data/SOURCES.md. In particular, the DR Congo and Uganda boundaries come from OpenStreetMap through
+geoBoundaries and are available under the Open Database License (ODbL), and the satellite imagery
+from Sentinel-2 cloudless by EOX is CC BY-NC-SA 4.0.
+
+CITATION
+If you use or refer to this work, please cite it as set out in CITATION.cff.

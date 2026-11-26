@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import json, base64, math, os
 # Run from anywhere: python3 scripts/build_scroll.py  (writes docs/index.html and docs/tex/*.webp)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -275,7 +276,7 @@ for f in files:
     _Im.open(f"{CON if f in ('bluemarble.jpg', 'blackmarble.jpg') else TER}/{f}").convert("RGB").save(f"{TEXDIR}/{w}", "WEBP", quality=80, method=6)
     texmap[f] = "tex/" + w
 html = open(P("scripts", "scroll_template.html")).read()
-html = html.replace("__DASHBAND__", open(P("scripts", "dashband.html")).read()).replace("__STEPS__", step_html).replace("__SOURCES__", src_html)
+html = html.replace("__DASHBAND__", open(P("scripts", "dashband.html")).read().split("\n", 1)[1]).replace("__STEPS__", step_html).replace("__SOURCES__", src_html)
 DATA["tex"] = texmap
 open(os.path.join(DATADIR, "story.json"), "w").write(json.dumps(DATA, ensure_ascii=False, separators=(",", ":")))
 # preload the data and the first chapter's tiles so they download alongside three.js

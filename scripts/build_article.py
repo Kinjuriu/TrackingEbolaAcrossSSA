@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 """Build docs/article.html, the long-form article that accompanies the storyboard and dashboard.
 
 Run from the repository root:  python3 scripts/build_article.py
@@ -17,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://kinjuriu.github.io/TrackingEbolaAcrossSSA'
 GITHUB = 'https://github.com/Kinjuriu'
 REPO = 'https://github.com/Kinjuriu/TrackingEbolaAcrossSSA'
-LINKEDIN = 'https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN'   # TODO Stephane: paste your LinkedIn profile URL
+LINKEDIN = 'https://www.linkedin.com/in/stephane-njoki/'
 PUBLISHED = '18 November 2026'
 TITLE = 'Ebola reached Nairobi. How much further can it go?'
 SUBTITLE = ('Where Ebola has appeared in Africa since 1976, how an outbreak grows or dies out, '
@@ -440,7 +441,7 @@ def header(active):
             f'<nav aria-label="Site">{nav}</nav></div></header>')
 
 def footer():
-    return (f'<footer class="site"><div class="site-in"><span>Built by Stephane Ngugi</span>'
+    return (f'<footer class="site"><div class="site-in"><span>Built by Stephane Ngugi</span><span class="cr">&copy; 2026 Stephane Ngugi &middot; <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></span>'
             f'<span class="social"><a href="{GITHUB}" aria-label="GitHub">{ICON_GH}</a><a href="{LINKEDIN}" aria-label="LinkedIn">{ICON_IN}</a></span>'
             f'<nav aria-label="Site, again"><a href="./">Storyboard</a><a href="./dashboard.html">Dashboard</a><a href="./article.html">Article</a><a href="{REPO}">Code and data</a></nav></div></footer>')
 
@@ -460,6 +461,7 @@ footer.site{margin-top:64px;font-size:15px}footer.site .site-in{min-height:72px}
 '''
 
 TEMPLATE = '''<!doctype html>
+<!-- Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE. -->
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -574,7 +576,7 @@ ol.refs a{{word-break:break-all}}
     <section id="notes"><h2>Notes</h2><ol>{NOTES}</ol></section>
     <section id="references"><h2>References</h2><ol class="refs">{REFS}</ol></section>
     <section id="citation" class="citebox"><h2>Reuse and citation</h2>
-      <p><b>Reuse.</b> Text and figures are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution CC BY 4.0</a>; please credit the authors when you reuse them. Figures drawn from WHO, ECDC and CDC data remain subject to those sources&rsquo; own terms.</p>
+      <p><b>Reuse.</b> Text and figures are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial CC BY-NC 4.0</a>: please credit the authors, say if you changed anything, and ask for permission before any commercial use. Versions of this article published before 26 November 2026 were offered under CC BY 4.0, and copies of those versions keep that licence. Figures drawn from WHO, ECDC and CDC data remain subject to those sources&rsquo; own terms; see <a href="https://github.com/Kinjuriu/TrackingEbolaAcrossSSA/blob/main/data/SOURCES.md">the list of sources and their licences</a>.</p>
       <p><b>Citation.</b> For attribution, please cite this work as:</p>
       <p>Ngugi, Stephane, and Lianne Mugure. 2026. &ldquo;{TITLE}&rdquo; 18 November 2026. <a href="{SITE}/article.html">{SITE}/article.html</a>.</p>
       <p>BibTeX citation:</p><pre><code>{BIB}</code></pre>

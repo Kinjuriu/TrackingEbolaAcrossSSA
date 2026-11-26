@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import numpy as np, json, base64, io
 from PIL import Image
 from scipy.ndimage import map_coordinates, gaussian_filter

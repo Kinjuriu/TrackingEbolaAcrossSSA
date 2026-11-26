@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 """Stills the site needs, taken with headless Chrome and saved as WebP in docs/img/:
 
 - poster-wide.webp, poster-tall.webp: the story's first frame, shown while the 3D map loads

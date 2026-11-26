@@ -58,9 +58,23 @@ The scripts were written for one working session and use absolute paths; change 
 - Sentinel-2 cloudless 2024 by EOX IT Services GmbH, contains modified Copernicus Sentinel data, CC BY-NC-SA 4.0. https://s2maps.eu
 - NASA Blue Marble Next Generation and VIIRS Black Marble, via NASA GIBS. https://earthdata.nasa.gov/gibs
 - Terrain Tiles on AWS. https://registry.opendata.aws/terrain-tiles/
-- Natural Earth (public domain) and geoBoundaries (CC BY 4.0).
+- Natural Earth (public domain) and geoBoundaries: DR Congo provinces and Uganda regions under the Open Database License (ODbL), from OpenStreetMap, and Kenya counties in the public domain, from RCMRD.
 
-Non-commercial use only, because of the Sentinel-2 2024 licence.
+The licence of every source is listed in [`data/SOURCES.md`](data/SOURCES.md).
+
+## Licence
+
+Copyright (c) 2026 Stephane Ngugi. All rights reserved.
+
+- **Code:** all rights reserved; see [`LICENSE`](LICENSE).
+- **Text, maps, charts and design** of the storyboard, dashboard, film and article: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
+- **Data:** keeps the licence of its source, listed in [`data/SOURCES.md`](data/SOURCES.md).
+
+### How to cite
+
+> Ngugi, S. (2026). *Ebola in Africa: 2014 to 2026.* https://kinjuriu.github.io/TrackingEbolaAcrossSSA/
+
+GitHub's "Cite this repository" button uses [`CITATION.cff`](CITATION.cff).
 
 ## Credit
 

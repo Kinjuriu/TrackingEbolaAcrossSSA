@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import json, base64, math
 # reuse the story data (spikes, timeline, camera, phases) from the first builder
 src = open("/home/claude/build_rising.py").read().split("data_json =")[0]

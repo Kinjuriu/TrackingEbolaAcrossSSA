@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import asyncio, sys, os
 from playwright.async_api import async_playwright
 V="/home/claude/vendor"

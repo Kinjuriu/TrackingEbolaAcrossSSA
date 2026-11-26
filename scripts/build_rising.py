@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import json, base64
 
 TEX = "/home/claude/tex"

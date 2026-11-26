@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 // Run in the browser console on a page from https://s3.amazonaws.com (any tile URL works).
 // Fetches free map tiles, stitches them on a canvas and saves one image per set.
 // Sentinel-2 cloudless 2016 by EOX (CC BY 4.0) + Terrain Tiles on AWS (terrarium encoding).

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 """Bake sharp terrain chunks from Sentinel-2 cloudless (EOX, 2016, CC BY 4.0) and AWS Terrain Tiles.
 Outputs equirectangular chunk textures (JPEG), a global height grid, and dims.json."""
 import numpy as np, json, base64, os, io

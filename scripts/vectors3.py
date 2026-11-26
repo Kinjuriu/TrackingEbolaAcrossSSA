@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import json, math
 LON0, LON1, LAT0, LAT1 = -28.0, 56.0, -40.5, 40.5
 def inb(p, pad=0.0): return LON0-pad < p[0] < LON1+pad and LAT0-pad < p[1] < LAT1+pad

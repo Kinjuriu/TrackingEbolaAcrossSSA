@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 import asyncio, os, subprocess, json, threading, functools, http.server
 from playwright.async_api import async_playwright
 exec(open("/home/claude/render/shoot.py").read().split("body=open")[0])

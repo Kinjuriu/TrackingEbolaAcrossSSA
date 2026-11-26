@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Stephane Ngugi. All rights reserved. See LICENSE.
 # Rebuilds docs/dashboard.html from scripts/dashboard_template.html, keeping the data that is
 # already inline in docs/dashboard.html (the "const DATA = ..., DEFAULTS = ...;" line).
 # Run from anywhere: python3 scripts/build_dashboard.py

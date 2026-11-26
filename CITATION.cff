@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "Ebola in Africa: 2014 to 2026"
+type: software
+authors:
+  - family-names: "Ngugi"
+    given-names: "Stephane"
+    affiliation: "Independent researcher"
+date-released: 2026-11-26
+url: "https://kinjuriu.github.io/TrackingEbolaAcrossSSA/"
+repository-code: "https://github.com/Kinjuriu/TrackingEbolaAcrossSSA"
+abstract: >-
+  A satellite-map storyboard, dashboard and article tracking Ebola outbreaks across sub-Saharan Africa
+  from the West African epidemic of 2014 to 2016 to the 2026 Bundibugyo virus outbreak and its cases in Nairobi.
+keywords:
+  - Ebola
+  - Bundibugyo virus
+  - sub-Saharan Africa
+  - outbreak tracking
+  - data visualization
+  - satellite imagery
+license-url: "https://github.com/Kinjuriu/TrackingEbolaAcrossSSA/blob/main/LICENSE"
